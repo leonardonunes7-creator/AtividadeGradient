@@ -1,0 +1,61 @@
+/* Gradiente de Fundo no Corpo da Página (Cores Vibrantes) */
+body {
+    /* Layout para centralizar o conteúdo verticalmente */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* Organiza os itens em coluna (título e botões) */
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* Aplicação do Gradiente de Fundo Principal (Roxo e Rosa) */
+    background: linear-gradient(135deg, #a200ff, #ff0077);
+    color: white; /* Cor do texto padrão para ser visível no fundo escuro */
+}
+
+/* Estilo do Título */
+h1 {
+    font-size: 2em;
+    margin-bottom: 50px; /* Espaçamento entre o título e os botões */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Sombra para destaque */
+}
+
+/* Estilo do Contêiner dos Botões */
+.container {
+    /* Alinhamento horizontal dos botões */
+    display: flex;
+    gap: 20px; /* Espaçamento entre os botões */
+    padding: 0;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+/* Estilo Básico do Botão (.btn) */
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px; /* Bordas arredondadas */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adiciona sombra para profundidade */
+
+    /* Gradiente de Fundo Inicial (Rosa/Vermelho) com 0 graus */
+    background-image: linear-gradient(0deg, #ff4c6c, #ff8c9c);
+
+    /* Definição da Transição (para o hover) */
+    transition: background-image 0.4s ease-out, box-shadow 0.4s ease-out, transform 0.4s ease-out;
+}
+
+/* Efeito de Transição no Hover */
+.btn:hover {
+    /* Modifica o gradiente: MUDANÇA DE ÂNGULO para 45deg */
+    background-image: linear-gradient(45deg, #ff3a5a, #ff7b99); /* Novas cores e ângulo */
+
+    /* Efeito de "pop" no hover */
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
